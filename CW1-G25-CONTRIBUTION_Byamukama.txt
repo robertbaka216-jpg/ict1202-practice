@@ -1,0 +1,15 @@
+Name: BYAMUKAMA ROBERT
+Registration number: VU-DIT-2607-5030-DAY
+Group: Day Group 25 (G25)
+Case: Case 5, Version E
+Role: Coder 2 - Input and Validation
+
+What I produced:
+- I added the pricing function declarations to src/parcel.h so
+  the main program can call the pricing functions.
+- I ran my assigned personal test row and added a screenshot
+  showing the program's result.
+
+My main commits:
+22145e5 Add parcel input 
+51a5ddf Add personal test screenshot
